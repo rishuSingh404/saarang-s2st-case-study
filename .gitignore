@@ -1,0 +1,16 @@
+# Strictly prevent accidental commits of data, audio, weights, or local artifacts
+*.wav
+*.mp3
+*.mp4
+*.jsonl
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.sqsh
+*.zip
+*.tar.gz
+.env
+.env.*
+__pycache__/
+.DS_Store
